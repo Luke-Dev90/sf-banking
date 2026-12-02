@@ -1,5 +1,5 @@
-import { getMovements } from '../services/movements.service';;
-import { MovementTable } from '../components/movements/MovementTable';
+import { getMovements } from '../../services/movements.service';;
+import { MovementTable } from '../../components/movements/MovementTable';
 
 export const metadata = {
     title: 'Movimientos',
