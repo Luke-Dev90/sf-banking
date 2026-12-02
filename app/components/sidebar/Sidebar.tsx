@@ -1,12 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-
+import { logoutAction } from '@/app/actions/auth.actions';
 import { usePathname } from 'next/navigation';
 
 const MENU_ITEMS = [
-    { label: 'Inicio', href: '/'},
-    { label: 'Movimientos', href: '/movements'}
+    { label: 'Inicio', href: '/dashboard'},
+    { label: 'Movimientos', href: '/dashboard/movements'},
 ]
 
 export function Sidebar() {
@@ -30,7 +30,13 @@ export function Sidebar() {
                         </Link>
                     );
                 })}
-
+                <form action={logoutAction}>
+                    <button
+                    type="submit"
+                    className="w-full rounded-lg px-4 py-2.5 text-left font-medium text-gray-700 hover:bg-gray-100">
+                        Cerrar sesión
+                    </button>
+                </form>
             </nav>
         </aside>
     )
